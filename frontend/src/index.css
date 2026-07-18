@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F5F3EC;
+  color: #1E2A2E;
+  font-family: 'Inter', sans-serif;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(30,42,46,0.05) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+::selection {
+  background-color: #DDBD6B;
+  color: #1E2A2E;
+}
+
+:focus-visible {
+  outline: 2px solid #2F6F54;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.ledger-tab {
+  position: relative;
+}
+.ledger-tab::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: 14px;
+  width: 18px;
+  height: 6px;
+  background: inherit;
+  border-radius: 3px 3px 0 0;
+}
+
+.perforated {
+  border-top: 1.5px dashed #D8D0BC;
+}
+
+.font-display {
+  font-family: 'Fraunces', serif;
+}
+.font-mono-num {
+  font-family: 'IBM Plex Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #DED7C3;
+  border-radius: 8px;
+  border: 2px solid #F5F3EC;
+}
